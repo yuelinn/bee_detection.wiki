@@ -3,9 +3,29 @@ Project for course module NPW 031
 
 [comment]: <> (Abstract should go here)
 
-## Objective
+TODO: make a nice picture here 
+
+## Why?
+% First, answer the WHY question: Why is that relevant? Why should I be
+% motivated to read the paper? Why should I care? (1 paragraph, 2-5 sentences)
+
+
+%% WHICH PROBLEM
+% Second, explain WHICH problem you are solving/address to solve.
+
+
+## Addressing the problem
+% Third, explain briefly how one can address the problem in general
+
 ## Key Contributions
+1. Data collection method
+1. Dataset 
+1. Machine Learning using dataset 
+1. proposed some methods in using ML results
+
+
 ## Methodology
+
 ## Dataset development 
 ### Data collection
 ### Data labelling 
