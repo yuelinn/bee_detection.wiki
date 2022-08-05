@@ -1,5 +1,8 @@
-# 
-Project for course module NPW 031 
+# Image-based Bee Detection 
+in the Field using 
+Machine Learning
+
+
 
 [comment]: <> (Abstract should go here)
 
@@ -34,6 +37,12 @@ TODO: make a nice picture here
 ## Results and Discussion 
 
 ## Future works 
+
+
+## Acknowledgements
+Project for course module NPW 031 
+Presented by: Linn and Julian
+Supervisors: Jana Kierdorf, Lukas Drees, Ribana Roscher
 
 
 % checklist
