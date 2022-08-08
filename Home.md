@@ -1,6 +1,6 @@
 # Image-based Bee Detection in the Field using Machine Learning
 
-The work presented here was done by Linn Chong and Julian Bauer, under the supervision of Jana Kierdorf, Lukas Drees, and Ribana Roscher at the University of Bonn for the module course NPW 031.
+
 
 
 [comment]: <> (Abstract should go here)
@@ -39,10 +39,7 @@ TODO: make a nice picture here
 
 
 ## Acknowledgements
-Project for course module NPW 031 
-Presented by: Linn and Julian
-Supervisors: Jana Kierdorf, Lukas Drees, Ribana Roscher
-
+The work presented here was done by Linn Chong and Julian Bauer, under the supervision of Jana Kierdorf, Lukas Drees, and Prof. Dr.-Ing. Ribana Roscher at the University of Bonn for the module course NPW 031. Additionally, we would like to thank Philipp Nachtweide and Dr. Sabine Seidel for their support.
 
 % checklist
 % do people outside your field understand the problem that you are addressing 
