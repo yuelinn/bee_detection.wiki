@@ -2,5 +2,5 @@
 * [Home][home]
 * [Why Bees][intro]
 
-[home]: https://github.com/bee_detection/wiki
-[intro]: https://github.com/bee_detection/wiki/Why-bees%3F
+[home]: https://github.com/yuelinn/bee_detection/wiki
+[intro]: https://github.com/yuelinn/bee_detection/wiki/Why-bees%3F
