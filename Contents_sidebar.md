@@ -1,8 +1,8 @@
 # Contents
 * [Home][home]
-* [Technical documentation][techdocs]
+* [Why Bees][intro]
 * [User manual][usermanual]
 
 [home]: https://github.com/myproject/wiki
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
+[intro]: https://github.com/myproject/wiki/Why-bees%3F
 [usermanual]: https://github.com/myproject/wiki/User-manual
