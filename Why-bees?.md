@@ -2,8 +2,7 @@
  motivated to read the paper? Why should I care? (1 paragraph, 2-5 sentences) -->
 
 Bees play an important role in our ecosystem as pollinators. However, bees may be negatively impacted by human activity such as intensive agricultural practices. 
-
-To ensure the 
+To ensure that bees are not 
  
 
 to make sure that the bees are okay 
