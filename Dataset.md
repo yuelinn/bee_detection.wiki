@@ -10,7 +10,7 @@ Location of data collection: Katzenburgweg 11, 53115 Bonn
 
 
 <p align="center">
-  <img width="460" height="300" src="https://user-images.githubusercontent.com/19858677/183496196-511741d6-a2e4-4bee-9884-a34e6f0cbe43.png">
+  <img width="460" src="https://user-images.githubusercontent.com/19858677/183496196-511741d6-a2e4-4bee-9884-a34e6f0cbe43.png"><br>
   Camera setup used to collect image data. 
 </p>
 
