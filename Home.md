@@ -1,45 +1,5 @@
 # Image-based Bee Detection in the Field using Machine Learning
 
+![bees](https://user-images.githubusercontent.com/19858677/183436090-546efb3c-b9a7-4041-9a75-7595eabbac15.png)
 
-TODO: make a nice picture here 
 TODO: Abstract should go here
-
-## Why?
-% First, answer the WHY question: Why is that relevant? Why should I be
-% motivated to read the paper? Why should I care? (1 paragraph, 2-5 sentences)
-
-
-%% WHICH PROBLEM
-% Second, explain WHICH problem you are solving/address to solve.
-
-
-## Addressing the problem
-% Third, explain briefly how one can address the problem in general
-
-## Key Contributions
-1. Data collection method
-1. Dataset 
-1. Machine Learning using dataset 
-1. proposed some methods in using ML results
-
-
-## Methodology
-
-## Dataset development 
-### Data collection
-### Data labelling 
-
-## Machine Learning Method 
-## Results and Discussion 
-
-## Future works 
-
-
-## Acknowledgements
-The work presented here was done by Linn Chong and Julian Bauer, under the supervision of Jana Kierdorf, Lukas Drees, and Prof. Dr.-Ing. Ribana Roscher at the University of Bonn for the module course NPW 031. Additionally, we would like to thank Philipp Nachtweide and Dr. Sabine Seidel for their support.
-
-% checklist
-% do people outside your field understand the problem that you are addressing 
-% do people outside your filed have an idea how your approach works
-% are people in your field able to reproduce your work
-% are people in your field able to reproduce your results 
