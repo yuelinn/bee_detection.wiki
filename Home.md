@@ -1,11 +1,8 @@
 # Image-based Bee Detection in the Field using Machine Learning
 
 
-
-
-[comment]: <> (Abstract should go here)
-
 TODO: make a nice picture here 
+TODO: Abstract should go here
 
 ## Why?
 % First, answer the WHY question: Why is that relevant? Why should I be
