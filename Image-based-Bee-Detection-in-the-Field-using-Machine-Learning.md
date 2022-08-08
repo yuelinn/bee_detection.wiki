@@ -1,6 +1,4 @@
-# Image-based Bee Detection 
-in the Field using 
-Machine Learning
+# Image-based Bee Detection in the Field using Machine Learning
 
 
 
