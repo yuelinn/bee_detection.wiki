@@ -1,1 +1,2 @@
-Machine Learning (CV) for Bumblebee species identification https://www.nature.com/articles/s41598-021-87210-1
++ Machine Learning (CV) for Bumblebee species identification https://www.nature.com/articles/s41598-021-87210-1
++ In enclosed space https://ars.els-cdn.com/content/image/1-s2.0-S0168169919301498-ga1_lrg.jpg
