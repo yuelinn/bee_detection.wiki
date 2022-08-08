@@ -3,6 +3,15 @@
 Images of bees 
 Labelled with bounding box annotations for 2 types of bees (honey bee vs bumble bee)
 
+## Data distribution
+
+| Plants  | Date(s)  | # images total | # images labelled  | # bounding boxes  | % honey bees | % bumble bees  | Additional Notes |
+|---|---|---|---|---|---|---|---|
+| Phacelia & rapeseed  |   |   |   |   |   |   |   |
+| Phacelia & weeds |   |   |   |   |   |   |   |
+| Clover  |   |   |   |   |   |   |   |
+
+
 
 ## Data Collection 
 Location of data collection: Katzenburgweg 11, 53115 Bonn
@@ -22,11 +31,6 @@ Camera type:
 
 
 
-| Plants  | Date(s)  | # images total | # images labelled  | # bounding boxes  | % honey bees | % bumble bees  | Additional Notes |
-|---|---|---|---|---|---|---|---|
-| Phacelia & rapeseed  |   |   |   |   |   |   |   |
-| Phacelia & weeds |   |   |   |   |   |   |   |
-| Clover  |   |   |   |   |   |   |   |
 
 
 
