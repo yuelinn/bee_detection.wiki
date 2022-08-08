@@ -3,6 +3,10 @@
 Images of bees 
 Labelled with bounding box annotations for 2 types of bees (honey bee vs bumble bee)
 
+
+To download our dataset, please contact Linn (linn.chong@uni-bonn.de) and she will be very glad to help.
+
+
 ## Data distribution
 
 | Plants  | Date(s)  | # images total | # images labelled  | # bounding boxes  | % honey bees | % bumble bees  | Additional Notes |
@@ -25,7 +29,7 @@ Location of data collection: Katzenburgweg 11, 53115 Bonn
 
 
 Adjustable height
-Camera type:
+Camera:
 
 
 
