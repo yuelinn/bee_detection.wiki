@@ -1,6 +1,9 @@
 # Contents
 * [Home][home]
-* [Why bees?][intro]
+* [Introduction][intro]
+* []
+* [Analysis][analysis]
 
 [home]: https://github.com/yuelinn/bee_detection/wiki
-[intro]: https://github.com/yuelinn/bee_detection/wiki/Why-bees%3F
+[intro]: https://github.com/yuelinn/bee_detection/wiki/Introduction
+[analysis]: https://github.com/yuelinn/bee_detection/wiki/Analysis
