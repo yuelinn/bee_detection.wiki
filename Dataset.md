@@ -9,11 +9,11 @@ To download our dataset, please contact Linn (linn.chong@uni-bonn.de) and she wi
 
 ## Data distribution
 
-| Plants  | Date(s)  | # images total | # images labelled  | # bounding boxes  | % honey bees | % bumble bees  | Additional Notes |
-|---|---|---|---|---|---|---|---|
-| Phacelia & rapeseed  |   |   |   |   |   |   |   |
-| Phacelia & weeds |   |   |   |   |   |   |   |
-| Clover  |   |   |   |   |   |   |   |
+| Plants  | # images total | # images labelled  | # bounding boxes  | % honey bees | % bumble bees  | Additional Notes |
+|---|---|---|---|---|---|---|
+| Phacelia & rapeseed  |   |   |   |   |   |   |
+| Phacelia & weeds |   |   |   |   |   |   |   
+| Clover  |   |   |   |   |   |   |   
 
 
 
