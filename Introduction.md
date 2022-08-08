@@ -13,4 +13,9 @@ Given that it is possible to take images of bees in a specified location, from t
 <!-- Addressing the problem: Third, explain briefly how one can address the problem in general -->
 These tasks can be achieved using machine learning-based computer vision methods. 
 
+Key contributions of our work are as follows:
++ We present our labelled dataset of honey bees and bumblebees in multiple fields, across multiple days
++ We present our approach in collecting image data in fields used in our dataset 
++ We show the feasibility of using Machine Learning Computer Vision methods on our dataset 
++ We perform analysis with our Machine Learning Computer Vision results
 
