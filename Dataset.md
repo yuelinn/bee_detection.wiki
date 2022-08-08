@@ -21,15 +21,16 @@ To download our dataset, please contact Linn (linn.chong@uni-bonn.de) and she wi
 Location of data collection: Katzenburgweg 11, 53115 Bonn
 
 
+Adjustable height up to 3 meters. 
+Maintain approximately 60 cm from the top of plant canopy.
+Camera: RICOH 
+
 
 <p align="center">
   <img width="460" src="https://user-images.githubusercontent.com/19858677/183496196-511741d6-a2e4-4bee-9884-a34e6f0cbe43.png"><br>
   Camera setup used to collect image data. 
 </p>
 
-
-Adjustable height
-Camera:
 
 
 
