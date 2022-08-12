@@ -1,8 +1,11 @@
 # Bee Detection Dataset 
 
-Images of bees 
-Labelled with bounding box annotations for 2 types of bees (honey bee vs bumble bee)
 
+We collected and labelled a dataset of images of bees for machine learning training. 
+We collected the images using a static camera, position in nadir over several different types of plants.
+See [this section](##data-collection) for more information on how the data was collected. 
+We labelled the images by manually with bounding boxes, for 2 types of bees (honey bee vs bumble bee).
+See [this section](##data-labelling) for more information on how the data was labelled.
 
 To download our dataset, please contact Linn (linn.chong@uni-bonn.de) and she will be very glad to help.
 
@@ -38,8 +41,7 @@ Camera: RICOH
 
 
 
-
-
 ## Data Labelling
 CVAT 
 unknown bees 
+challenge of identifying bees from mimicary insects 
