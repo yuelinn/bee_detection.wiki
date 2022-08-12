@@ -3,9 +3,9 @@
 
 We collected and labelled a dataset of images of bees in the field for machine learning training. 
 We collected over XXX images using a static camera, position in nadir over three different types of plants.
-See [this section](##data-collection) for more information on how the data was collected. 
+See [this section on the data collection method](##data-collection) for more information on how the data was collected. 
 From the images we collected, we labelled XXX images by manually with bounding boxes, for 2 types of bees (honey bee vs bumble bee).
-See [this section](##data-labelling) for more information on how the data was labelled.
+See [this section on the data labelling](##data-labelling) for more information on how the data was labelled.
 
 To download our dataset, please contact Linn (linn.chong@uni-bonn.de).
 
