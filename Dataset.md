@@ -7,7 +7,7 @@ See [this section](##data-collection) for more information on how the data was c
 We labelled the images by manually with bounding boxes, for 2 types of bees (honey bee vs bumble bee).
 See [this section](##data-labelling) for more information on how the data was labelled.
 
-To download our dataset, please contact Linn (linn.chong@uni-bonn.de) and she will be very glad to help.
+To download our dataset, please contact Linn (linn.chong@uni-bonn.de).
 
 
 ## Data distribution
