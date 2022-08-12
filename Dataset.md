@@ -45,3 +45,4 @@ Camera: RICOH
 CVAT 
 unknown bees 
 challenge of identifying bees from mimicary insects 
+yolo format (text file, same name as image, for each bounding box, new line with the params ... )
