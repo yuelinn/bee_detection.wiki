@@ -23,8 +23,8 @@ The table below shows some key
 | Plants  | Total number of images | Number of images labelled <sup>1</sup>  | Number of bounding boxes  | Percentage of bumble bees <sup>2</sup> | Percentage of honey bees <sup>2</sup> |  
 |---|---|---|---|---|---|
 | Phacelia & rapeseed  |  2566 | 2566  |  5927 | 46.60%  |  44.17% |   
-| Phacelia & weeds |   |  50 |   |   |   |   
-| Clover  |   | 50  |   |   |   |   
+| Phacelia & weeds | 1523  |  52 |   |   |   |   
+| Clover  | 1460  | 52  |   |   |   |   
 
 <sup>1</sup> "# images labelled" refer to the total number of images that was manually gone through. This includes a very small percentage of images with no bees in them. 
 
