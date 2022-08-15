@@ -20,16 +20,13 @@ Some examples of the bees in our dataset:
 
 
 The table below shows some key 
-| Plants  | Total number of images | Number of images labelled<sup>1</sup>  | Number of bounding boxes  | Percentage of bumble bees <sup>2</sup> | Percentage of honey bees <sup>2</sup> |  
-|---|---|---|---|---|---|
-| Phacelia & rapeseed  |  2566 | 2566  |  5927 | 46.60%  |  44.17% |   
-| Phacelia & weeds | 1523  |  52 |   |   |   |   
-| Clover  | 1460  | 52  |   |   |   |   
+| Plants  | Total number of images | Number of images labelled<sup>1</sup>  |
+|---|---|---|
+| Phacelia & rapeseed  |  2566 | 2566  |
+| Phacelia & weeds | 1523  |  52 | 
+| Clover  | 1460  | 52  |  
 
 <sup>1</sup> "# images labelled" refer to the total number of images that was manually gone through. This includes a very small percentage of images with no bees in them. 
-
-<sup>2</sup> The percentages of honey bees and bumble bees do not add up to 100% because there is a "third class" which mark "unknown bees". The bees that are labelled as "unknown bees" can be identified as bees but cannot be differentiated between a honey bee or a bumble bee.
-
 
 
 For the labelled "Phacelia & rapeseed" data, we randomly generated the train-val-test splits.  Distribution of this split is as follows:
