@@ -41,18 +41,23 @@ On average, there are 2.31 bees per image in the "Phacelia & rapeseed" dataset.
 All images are of size 4608 pixels by 3456 pixels. 
 
 ## Data Collection 
-Location of data collection: Katzenburgweg 11, 53115 Bonn
 
+We collected data at the fields of Katzenburgweg 11, 53115 Bonn. The setup we used to collect data is as shown in the figure below:
+ 
+<p align="center">
+  <img width="460" src="https://user-images.githubusercontent.com/19858677/183496196-511741d6-a2e4-4bee-9884-a34e6f0cbe43.png"><br>
+  Setup used to collect image data. 
+</p>
+
+We used two identical setup as shown in the figure above for data collection. 
+
+The height of the arm where the camera is mounted 
 
 Adjustable height up to 3 meters. 
 Maintain approximately 60 cm from the top of plant canopy.
 Camera: RICOH 
 Interval shooting of 10 seconds (for phacelia-rapeseed) and XXX s (for clover and phacelia-weed)
 
-<p align="center">
-  <img width="460" src="https://user-images.githubusercontent.com/19858677/183496196-511741d6-a2e4-4bee-9884-a34e6f0cbe43.png"><br>
-  Camera setup used to collect image data. 
-</p>
 
 
 We collected data over 
