@@ -20,7 +20,7 @@ Some examples of the bees in our dataset:
 
 
 The table below shows some key 
-| Plants  | Total number of images | Number of images labelled <sup>1</sup>  | Number of bounding boxes  | Percentage of bumble bees <sup>2</sup> | Percentage of honey bees <sup>2</sup> |  
+| Plants  | Total number of images | Number of images labelled<sup>1</sup>  | Number of bounding boxes  | Percentage of bumble bees <sup>2</sup> | Percentage of honey bees <sup>2</sup> |  
 |---|---|---|---|---|---|
 | Phacelia & rapeseed  |  2566 | 2566  |  5927 | 46.60%  |  44.17% |   
 | Phacelia & weeds | 1523  |  52 |   |   |   |   
