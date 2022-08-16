@@ -6,7 +6,7 @@ We are able to perform the heat map analysis since we collected image data using
 
 ## Creation of the heat maps
 The following were the steps taken to create the heat maps:
-1. **Bee count.** Using the machine learning methods describe in [the section on Machine Learning](https://github.com/yuelinn/bee_detection/wiki/Machine-Learning), the location of the bees in each image was obtained. The geometric center of the bounding box detected was used to denote the location of the bee in the image coordinate frame.
+1. **Bee detection.** Using the machine learning methods describe in [the section on Machine Learning](https://github.com/yuelinn/bee_detection/wiki/Machine-Learning), the location of the bees in each image was obtained. The geometric center of the bounding box detected was used to denote the location of the bee in the image coordinate frame.
 2. **Histogram binning.** A 2D histogram was generated with the number of bees detected in a given location.
 3. **Gaussian filter.** A Gaussian filter is applied to the 2D histogram. This step is necessary since the location of the bees may not be very accurate.
 4. **Overlay heat map onto RGB image.** To map the information from the heat map to the plants, the the heat map was overlaid onto an RGB image of the plants. 
