@@ -7,7 +7,7 @@ However, current methods used to observe bees such as manual counting and catchi
 Therefore, an automatic way of measuring activity of bees is necessary. 
 
 <!-- WHICH PROBLEM: Second, explain WHICH problem you are solving/address to solve. -->
-Given that it is possible to take images of bees in a specified location, from the images, it should be possible to automatically count and locate each bee in a given picture. It should also be possible to identify each bee as a honey bee or a bumble bee from the images.
+Given that it is possible to take images of bees in a specified location, it should be possible to automatically count and locate each bee in a given image. It should also be possible to identify each bee as a honey bee or a bumble bee from the images.
 These tasks can be achieved using machine learning-based computer vision methods. 
 
 This wiki contains the following:
