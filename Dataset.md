@@ -17,7 +17,8 @@ Some examples of the bees in our dataset:
 
 ## Metadata
 
-The table below shows the number of images collected and labelled.
+The table below shows the number of images collected and labelled. We label only a small amount of phacelia & weed and clover images as we only use them for testing and not training.
+
 | Plants  | Total number of images | Number of images labelled<sup>1</sup>  |
 |---|---|---|
 | Phacelia & rapeseed  |  2566 | 2566  |
