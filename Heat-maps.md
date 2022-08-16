@@ -1,0 +1,19 @@
+Using the detections from the machine learning method, YOLOv5, we can perform some analysis of the bees present in the data collected. We propose using "heat maps" to indicate the location where bees were detected in a given image sequence. With the heat map, we can analyse where the bees tend to prefer to go, which may indicate the bees' preference to specific plants.
+
+We are able to perform the heat map analysis since we collected image data using a stationary rig over a period of time. Thus, we are able to map the locations where the bees were detected in the image sequence, to the plants that can be seen in the images.
+
+
+## Creation of the heat maps
+The following were the steps taken to create the heat maps
+1. Data allocation 
+2. Histogram binning
+3. Gaussian filter 
+4. (for visualisation) overlay onto RGB image
+
+## Examples of heat maps
+Heat map for Phacelia-rapseed:
+![image](https://user-images.githubusercontent.com/19858677/184887282-c2e7cab9-194a-4d5f-979e-0c723ad557ca.png)
+Heat map for Phacelia-weed:
+![image](https://user-images.githubusercontent.com/19858677/184887341-be111e76-f3ca-4c8c-b502-884f8b14d107.png)
+Heat map for clovers:
+![image](https://user-images.githubusercontent.com/19858677/184887487-496a4065-1c2a-411f-beea-412028d5404c.png)
