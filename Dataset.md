@@ -21,8 +21,8 @@ The table below shows the number of images collected and labelled. We label only
 
 | Plants  | Total number of images | Number of images labelled<sup>1</sup>  |
 |---|---|---|
-| Phacelia & rapeseed  |  2566 | 2566  |
-| Phacelia & weeds | 1523  |  52 | 
+| Phacelia - rapeseed  |  2566 | 2566  |
+| Phacelia - weeds | 1523  |  52 | 
 | Clover  | 1460  | 52  |  
 
 <sup>1</sup> "# images labelled" refer to the total number of images that was manually gone through. This includes a very small percentage of images with no bees in them. 
