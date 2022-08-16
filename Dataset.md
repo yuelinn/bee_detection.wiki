@@ -2,9 +2,9 @@
 
 
 We collected and labelled a dataset of images of bees in the field for machine learning training. 
-We collected over XXX images using a static camera, position in nadir over three different types of plants.
+We collected over 5549 images using a static camera, position in nadir over three different types of plants.
 See [this section on the data collection method](##data-collection) for more information on how the data was collected. 
-From the images we collected, we labelled XXX images by manually with bounding boxes, for 2 types of bees (honey bee vs bumble bee).
+From the images we collected, we labelled 2670 images by manually with bounding boxes, for 2 types of bees (honey bee vs bumble bee).
 See [this section on the data labelling](##data-labelling) for more information on how the data was labelled.
 
 To download our dataset, please contact Linn (linn.chong@uni-bonn.de).
@@ -17,9 +17,7 @@ Some examples of the bees in our dataset:
 
 ## Metadata
 
-
-
-The table below shows some key 
+The table below shows the number of images collected and labelled.
 | Plants  | Total number of images | Number of images labelled<sup>1</sup>  |
 |---|---|---|
 | Phacelia & rapeseed  |  2566 | 2566  |
@@ -27,6 +25,9 @@ The table below shows some key
 | Clover  | 1460  | 52  |  
 
 <sup>1</sup> "# images labelled" refer to the total number of images that was manually gone through. This includes a very small percentage of images with no bees in them. 
+
+We collected data over 3 different plant plots, and the figure below shows the difference in appearances of the 3 plant plots.
+![image](https://user-images.githubusercontent.com/19858677/184385967-bbee5d21-feb4-455d-92d3-341b1d85b731.png)
 
 
 For the labelled "Phacelia & rapeseed" data, we randomly generated the train-val-test splits.  Distribution of this split is as follows:
@@ -45,31 +46,24 @@ All images are of size 4608 pixels by 3456 pixels.
 We collected data at the fields of Katzenburgweg 11, 53115 Bonn. The setup we used to collect data is as shown in the figure below:
  
 <p align="center">
-  <img width="460" src="https://user-images.githubusercontent.com/19858677/183496196-511741d6-a2e4-4bee-9884-a34e6f0cbe43.png"><br>
+  <img width="
+Difference in appearances of the plants
+460" src="https://user-images.githubusercontent.com/19858677/183496196-511741d6-a2e4-4bee-9884-a34e6f0cbe43.png"><br>
   Setup used to collect image data. 
 </p>
 
-We used two identical setup as shown in the figure above for data collection. 
+We used two identical setup as shown in the figure above for data collection. Data of the phacelia-weed and clovers were collected concurrently.
 
-The height of the arm where the camera is mounted 
+The height of the arm where the camera is mounted is adjustable up to the maximum of 3 meters. We adjusted the height to be approximately 60 cm above the plant canopy during data collection. We used the digital camera RICOH WG-70 to capture the images.
 
-Adjustable height up to 3 meters. 
-Maintain approximately 60 cm from the top of plant canopy.
-Camera: RICOH 
-Interval shooting of 10 seconds (for phacelia-rapeseed) and XXX s (for clover and phacelia-weed)
-
-
-
-We collected data over 
-Difference in appearances of the plants
-
-![image](https://user-images.githubusercontent.com/19858677/184385967-bbee5d21-feb4-455d-92d3-341b1d85b731.png)
-
-
+The images were capture at every 10 seconds for phacelia-rapeseed plants, and 20 seconds for clover and phacelia-weed plants. 
 
 
 ## Data Labelling
-CVAT 
-unknown bees 
-challenge of identifying bees from mimicary insects 
-yolo format (text file, same name as image, for each bounding box, new line with the params ... )
+
+The data collected was then labelled using the offline [CVAT tool](https://github.com/openvinotoolkit/cvat). 
+There were 2 main cases where labelling was difficult:
+1. _The case where a bee could not be identified as a honey bee or a bumblebee, but is definitely a bee_: For these cases, we created an additional class, "unknown bees", which could be treated as special cases during training and testing.
+2. _The case where an insect looks like a bee but is not a bee_: For these cases, we ignore the insect and do not asign any label to it.
+
+We exported the data with the [CVAT YOLO format](https://openvinotoolkit.github.io/cvat/docs/manual/advanced/formats/format-yolo/). 
