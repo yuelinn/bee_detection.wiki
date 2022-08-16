@@ -7,7 +7,15 @@ The workflow is as shown in the figure below. The YOLOv5 neural network takes in
 ![image](https://user-images.githubusercontent.com/19858677/184860857-427dc8d8-15fd-45a7-b4bf-4661e049f2f0.png)
 
 ### Training details
-YOLOv5 comes with 
+We trained YOLOv5 with the following settings:
+
+
+| Hyperparameter | Value |
+|---|---|
+| Model size | Medium |
+| Batch size | 8 |
+| Maximum epochs | 300 |
+| Input image size | 1280 |
 
  
 ## Metrics and performance
