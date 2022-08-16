@@ -26,15 +26,17 @@ All metrics presented in this section were calculated using the evaluation scrip
 
 We randomly selected a small amount of the phacelia-weed and clover images and labelled them for a test set. We found that there were no bumblebees present in the randomly selected images of clover plants, hence there is no true positives for bumblebees in the clover test set.
 
-The table below shows the performance of YOLOv5 on the 3 plants. We present 2 types of metrics: (1) missed bees and (2) "not bees". The missed bees case encompasses false negatives where the YOLOv5 failed to detect the bee in the image. It also includes a small percentage of misclassified bees. Refer to [the section on confusion matrices](#confusion-matrices) for the breakdown of the counts.
-
-The YOLOv5 neural network was only trained with images of phacelia-rapeseed. Hence, we see as expected, a lower performance on the phacelia-weed and even lower performance on clovers. Note that the lower number of "not bees"
+The table below shows the performance of YOLOv5 on the 3 plants. We present 2 types of metrics: (1) missed bees and (2) "not bees". The missed bees case encompasses false negatives where the YOLOv5 failed to detect the bee in the image. It also includes a small percentage of misclassified bees. The "not bees" cases represent the times when YOLOv5 detects a bee when there is none.
+Refer to [the section on confusion matrices](#confusion-matrices) for the raw counts.
 
 | Phacelia-rapeseed | Phacelia-weed | Clover |
 |-- | -- | -- | 
 | Honey bees missed | 33 % | 51 % | 67 % |
 | Bumblebees missed | 18 % | 24 % | N.A. |
 | “Not bees” | 26 % | 48 % | 16 % |
+
+The YOLOv5 neural network was only trained with images of phacelia-rapeseed. Hence, we see as expected, a lower performance on the phacelia-weed and even lower performance on clovers. Note that the lower number of "not bees" in the clover set is most likely due to the lower number of bees YOLOv5 outputs, and is not necessarily an indication that the network is better performing. 
+
 
 ### Precision-Recall curve 
 Below is the precision-recall curve for the phacelia-rapeseed plants. We achieved a mean Average Precision (mAP) of 0.509 at IoU of 0.5.
@@ -45,25 +47,28 @@ Below is the precision-recall curve for the phacelia-rapeseed plants. We achieve
 We present the confusion matrices of test sets from the 3 plant types. Unlike typical confusion matrices, the numbers presented are before normalisation. This is to highlight the difference in the sizes of the test set which is important to note.
 
 Phacelia-rapeseed Confusion Matrix:
-|168 | 7 | 4 | 61 |
-|-- | -- | -- | --|
-| **8** | **210** | **5** | **42** |
-| **7** | **3** | **5** | **10** |
-| **68** | **37** | **41** | **0** |
+| | True honey bee | True bumblebee | True "unknown bee" | Background |
+-- |-- | -- | -- | --|
+**Predicted honeybee** |168 | 7 | 4 | 61 |
+**Predicted bumblebee** | 8 | 210 | 5 | 42 |
+**Predicted "unknown bee"** | 7 | 3 | 5 | 10 |
+**Predicted background** |68 | 37 | 41 |  |
 
 Phacelia-weed Confusion Matrix:
-39 | 0 | 3 | 35
--- | -- | -- | --
-1 | 13 | 0 | 9
-0 | 0 | 0 | 1
-40 | 4 | 10 | 0
+| | True honey bee | True bumblebee | True "unknown bee" | Background |
+-- |-- | -- | -- | --|
+**Predicted honeybee** | 39 | 0 | 3 | 35
+**Predicted bumblebee** |1 | 13 | 0 | 9
+**Predicted "unknown bee"** | 0 | 0 | 0 | 1
+**Predicted background** |40 | 4 | 10 | 0
 
 
 Clover Confusion Matrix:
-21 | 0 | 0 | 2
--- | -- | -- | --
-0 | 0 | 0 | 2
-0 | 0 | 0 | 0
-42 | 0 | 11 | 0
+| | True honey bee | True bumblebee | True "unknown bee" | Background |
+-- |-- | -- | -- | --|
+**Predicted honeybee** |21 | 0 | 0 | 2
+**Predicted bumblebee** |0 | 0 | 0 | 2
+**Predicted "unknown bee"** | 0 | 0 | 0 | 0
+**Predicted background** |42 | 0 | 11 | 0
 
 
