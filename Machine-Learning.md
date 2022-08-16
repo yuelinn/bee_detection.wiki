@@ -10,5 +10,7 @@ We used the data we labelled to train the Neural Network, [YOLOv5](https://githu
  
 ## Metrics and performance
 
+![image](https://user-images.githubusercontent.com/19858677/184861054-7d70d23e-321f-42a6-a265-8871a146a679.png)
+
 confusion matrix
 p-r curve 
