@@ -18,7 +18,7 @@ We trained YOLOv5 with the following settings:
 | Input image size | 1280 |
 
  
-## Metrics and performance
+## Results and Discussions
 Below are some examples of correctly detected bees:
 ![image](https://user-images.githubusercontent.com/19858677/184861054-7d70d23e-321f-42a6-a265-8871a146a679.png)
 
@@ -31,6 +31,7 @@ The table below shows the performance of YOLOv5 on the 3 plants.
 | “Not bees” | 26 % | 48 % | 16 % |
 
 ### Precision-Recall curve 
+![image](https://user-images.githubusercontent.com/19858677/184873953-be0c9753-07e8-4a64-ba01-87b563d73a87.png)
 
 
 ### Confusion matrices
@@ -58,7 +59,3 @@ Clover Confusion Matrix:
 0 | 0 | 0 | 0
 42 | 0 | 11 | 0
 
-
-
-
-## Discussion 
