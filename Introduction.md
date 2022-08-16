@@ -1,7 +1,7 @@
 <!-- First, answer the WHY question: Why is that relevant? Why should I be 
  motivated to read the paper? Why should I care? (1 paragraph, 2-5 sentences) -->
 
-Bees play an important role in our ecosystem as, and may be negatively impacted by human activity such as intensive agricultural practices. 
+Bees play an important role in our ecosystem as pollinators. Yet, bees may be negatively impacted by human activity such as intensive agricultural practices. 
 To understand and abate negative impacts on bees, there is a need to quantitatively measure the activity of bees in their natural environment. 
 However, current methods used to observe bees such as manual counting and catching are labour intensive, not scalable, and prone to human error.
 Therefore, an automatic way of measuring activity of bees is necessary. 
