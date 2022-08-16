@@ -24,7 +24,11 @@ Below are some examples of correctly detected bees:
 
 All metrics presented in this section were calculated using the evaluation scripts from the ultralytics YOLOv5 repo. We used the confidence threshold of 0.001 for all calculations. 
 
-The table below shows the performance of YOLOv5 on the 3 plants. 
+We randomly selected a small amount of the phacelia-weed and clover images and labelled them for a test set. We found that there were no bumblebees present in the randomly selected images of clover plants, hence there is no true positives for bumblebees in the clover test set.
+
+The table below shows the performance of YOLOv5 on the 3 plants. We present 2 types of metrics: (1) missed bees and (2) "not bees". The missed bees case encompasses false negatives where the YOLOv5 failed to detect the bee in the image. It also includes a small percentage of misclassified bees. Refer to [the section on confusion matrices](###confusion-matrices) for the breakdown of the counts.
+
+The YOLOv5 neural network was only trained with images of phacelia-rapeseed. Hence, we see as expected, a lower performance on the phacelia-weed and even lower performance on clovers. Note that the lower number of "not bees"
 
 | Phacelia-rapeseed | Phacelia-weed | Clover |
 |-- | -- | -- | 
@@ -33,11 +37,12 @@ The table below shows the performance of YOLOv5 on the 3 plants.
 | “Not bees” | 26 % | 48 % | 16 % |
 
 ### Precision-Recall curve 
+Below is the precision-recall curve for the phacelia-rapeseed plants. We achieved a mean Average Precision (mAP) of 0.509 at IoU of 0.5.
 ![image](https://user-images.githubusercontent.com/19858677/184873953-be0c9753-07e8-4a64-ba01-87b563d73a87.png)
 
 
 ### Confusion matrices
-We present the confusion matrices of test sets from the 3 plant types. Unlike typical confusion matrices, the numbers presented are before normalisation. This is to highlight the difference in the sizes of the test set which is important for discussion of the results.
+We present the confusion matrices of test sets from the 3 plant types. Unlike typical confusion matrices, the numbers presented are before normalisation. This is to highlight the difference in the sizes of the test set which is important to note.
 
 Phacelia-rapeseed Confusion Matrix:
 |168 | 7 | 4 | 61 |
@@ -60,4 +65,5 @@ Clover Confusion Matrix:
 0 | 0 | 0 | 2
 0 | 0 | 0 | 0
 42 | 0 | 11 | 0
+
 
