@@ -2,7 +2,7 @@
 
 
 We collected and labelled a dataset of images of bees in the field for machine learning training. 
-We collected over 5549 images using a static camera, position in nadir over three different types of plants.
+We collected over 5549 images using a static camera, in nadir position over three different types of plants.
 See [this section on the data collection method](##data-collection) for more information on how the data was collected. 
 From the images we collected, we labelled 2670 images by manually with bounding boxes, for 2 types of bees (honey bee vs bumble bee).
 See [this section on the data labelling](##data-labelling) for more information on how the data was labelled.
@@ -63,7 +63,7 @@ The images were capture at every 10 seconds for phacelia-rapeseed plants, and 20
 
 The data collected was then labelled using the offline [CVAT tool](https://github.com/openvinotoolkit/cvat). 
 There were 2 main cases where labelling was difficult:
-1. _The case where a bee could not be identified as a honey bee or a bumblebee, but is definitely a bee_: For these cases, we created an additional class, "unknown bees", which could be treated as special cases during training and testing.
+1. _The case where a bee could not be identified as a honey bee or a bumblebee, but is definitely a bee_: For these cases, we created an additional label, "unknown bees", which could be treated as special cases during training and testing.
 2. _The case where an insect looks like a bee but is not a bee_: For these cases, we ignore the insect and do not asign any label to it.
 
 We exported the data with the [CVAT YOLO format](https://openvinotoolkit.github.io/cvat/docs/manual/advanced/formats/format-yolo/). 
