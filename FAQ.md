@@ -10,7 +10,7 @@ By tracking bees in videos, we would be better able to count the number of bees 
 **A:**
 Currently, the main issue is with the low performance of the YOLOv5. We did not manage to perform any improvements to YOLOv5 and mostly used it directly from the repo. Thus, it is highly likely that some ablation studies or training modifications would improve beyond the current reported performance.
 It would also be interesting to look at other object detection methods such as YOLOv7 or CenterNet.
-
+As there is a very large performance drop, we will have to look into domain adaptation or domain generalisation methods so that our method can be used to detect bees on different plants.
 
 ### Q: Are you the first to have done this? What is your novel contribution?
 **A:**
