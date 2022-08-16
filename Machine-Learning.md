@@ -22,6 +22,43 @@ We trained YOLOv5 with the following settings:
 Below are some examples of correctly detected bees:
 ![image](https://user-images.githubusercontent.com/19858677/184861054-7d70d23e-321f-42a6-a265-8871a146a679.png)
 
+The table below shows the performance of YOLOv5 on the 3 plants. 
 
-confusion matrix
-p-r curve 
+| Phacelia-rapeseed | Phacelia-weed | Clover |
+|-- | -- | -- | 
+| Honey bees missed | 33 % | 51 % | 67 % |
+| Bumblebees missed | 18 % | 24 % | N.A. |
+| “Not bees” | 26 % | 48 % | 16 % |
+
+### Precision-Recall curve 
+
+
+### Confusion matrices
+We present the confusion matrices of test sets from the 3 plant types. Unlike typical confusion matrices, the numbers presented are before normalisation. This is to highlight the difference in the sizes of the test set which is important for discussion of the results.
+
+Phacelia-rapeseed Confusion Matrix:
+|168 | 7 | 4 | 61 |
+|-- | -- | -- | --|
+| **8** | **210** | **5** | **42** |
+| **7** | **3** | **5** | **10** |
+| **68** | **37** | **41** | **0** |
+
+Phacelia-weed Confusion Matrix:
+39 | 0 | 3 | 35
+-- | -- | -- | --
+1 | 13 | 0 | 9
+0 | 0 | 0 | 1
+40 | 4 | 10 | 0
+
+
+Clover Confusion Matrix:
+21 | 0 | 0 | 2
+-- | -- | -- | --
+0 | 0 | 0 | 2
+0 | 0 | 0 | 0
+42 | 0 | 11 | 0
+
+
+
+
+## Discussion 
