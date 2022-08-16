@@ -1,7 +1,7 @@
 # Bee detection with YOLOv5 
 
 ## Method
-We used the data we labelled to train the Neural Network, [YOLOv5](https://github.com/yuelinn/yolov5). We forked this code from [ultralytics](https://github.com/ultralytics/yolov5), which is an implementation of [YOLOv4](https://arxiv.org/abs/2004.10934).
+We used the data we labelled to train the Neural Network, [YOLOv5](https://github.com/yuelinn/yolov5) to detect honey bees and bumblebees. We forked this code from [ultralytics](https://github.com/ultralytics/yolov5), which is an implementation of [YOLOv4](https://arxiv.org/abs/2004.10934).
 
 The workflow is as shown in the figure below. The YOLOv5 neural network takes in a RGB image as input, and outputs the bounding boxes and bee type of each detected bee. 
 
