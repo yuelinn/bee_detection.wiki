@@ -16,3 +16,4 @@ This wiki contains the following:
 + We show the feasibility of using Machine Learning Computer Vision methods on our dataset 
 + We perform analysis with our Machine Learning Computer Vision results
 
+The work presented in this repo was done by Linn Chong and Julian Bauer, under the supervision of Jana Kierdorf, Lukas Drees, and Prof. Dr.-Ing. Ribana Roscher at the University of Bonn for the module NPW 031.
