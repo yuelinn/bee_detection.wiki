@@ -4,7 +4,7 @@ Here are some frequently asked questions about this project and my personal resp
 **A:**
 By presenting capabilities to detect bees in a single image, we will be able to later extend our work to 
 tracking bees in image sequences with shorter interval times (aka videos) but this remains as future work. 
-By tracking bees in videos, we would be better able to count the number of bees at a place for a given time period since we will not double-count a bee which appears in multiple images. However, in data collection, capturing images gives better resolution which can help the training of the neural network, which can later be used to detect bees in videos for tracking-by-detection methods.
+By tracking bees in videos, we would be better able to count the number of bees at a place for a given time period since we will not double-count a bee which appears in multiple images. However, in data collection, capturing images gives better resolution which can help the training of the neural network, which can later be used to detect bees in videos for tracking-by-detection methods (ie, high resolution data is better for training and labelling). Hence, we decided to collect image data instead of video data.
 
 ### Q: What are the key current limitations of bee detection presented?
 **A:**
