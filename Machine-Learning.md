@@ -26,7 +26,7 @@ All metrics presented in this section were calculated using the evaluation scrip
 
 We randomly selected a small amount of the phacelia-weed and clover images and labelled them for a test set. We found that there were no bumblebees present in the randomly selected images of clover plants, hence there is no true positives for bumblebees in the clover test set.
 
-The table below shows the performance of YOLOv5 on the 3 plants. We present 2 types of metrics: (1) missed bees and (2) "not bees". The missed bees case encompasses false negatives where the YOLOv5 failed to detect the bee in the image. It also includes a small percentage of misclassified bees. Refer to [the section on confusion matrices](###confusion-matrices) for the breakdown of the counts.
+The table below shows the performance of YOLOv5 on the 3 plants. We present 2 types of metrics: (1) missed bees and (2) "not bees". The missed bees case encompasses false negatives where the YOLOv5 failed to detect the bee in the image. It also includes a small percentage of misclassified bees. Refer to [the section on confusion matrices](#confusion-matrices) for the breakdown of the counts.
 
 The YOLOv5 neural network was only trained with images of phacelia-rapeseed. Hence, we see as expected, a lower performance on the phacelia-weed and even lower performance on clovers. Note that the lower number of "not bees"
 
