@@ -1,3 +1,4 @@
+# Bee detection with YOLOv5 
 
 ## Method
 We used the data we labelled to train the Neural Network, [YOLOv5](https://github.com/yuelinn/yolov5). We forked this code from [ultralytics](https://github.com/ultralytics/yolov5), which is an implementation of [YOLOv4](https://arxiv.org/abs/2004.10934).
