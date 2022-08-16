@@ -60,7 +60,7 @@ Phacelia-weed Confusion Matrix:
 **Predicted honeybee** | 39 | 0 | 3 | 35
 **Predicted bumblebee** |1 | 13 | 0 | 9
 **Predicted "unknown bee"** | 0 | 0 | 0 | 1
-**Predicted background** |40 | 4 | 10 | 0
+**Predicted background** |40 | 4 | 10 | 
 
 
 Clover Confusion Matrix:
@@ -69,6 +69,6 @@ Clover Confusion Matrix:
 **Predicted honeybee** |21 | 0 | 0 | 2
 **Predicted bumblebee** |0 | 0 | 0 | 2
 **Predicted "unknown bee"** | 0 | 0 | 0 | 0
-**Predicted background** |42 | 0 | 11 | 0
+**Predicted background** |42 | 0 | 11 | 
 
 
