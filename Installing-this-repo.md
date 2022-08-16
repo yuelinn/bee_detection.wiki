@@ -1,1 +1,0 @@
-Some notes about the conda env, etc
