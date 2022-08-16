@@ -1,4 +1,4 @@
-Using the detections from the machine learning method, YOLOv5, we can perform some analysis of the bees present in the data collected. We propose using "heat maps" to indicate the location where bees were detected in a given image sequence. With the heat map, we can analyse where the bees tend to prefer to go, which may indicate the bees' preference to specific plants.
+Using the detections from the machine learning method, YOLOv5, we can perform some analysis of the bees present in the data collected. We propose using "heat maps" to indicate the frequency a location bees were detected in a given image sequence. With the heat map, we can analyse where the bees tend to prefer to go, which may indicate the bees' preference to specific plants.
 
 We are able to perform the heat map analysis since we collected image data using a stationary rig over a period of time. Thus, we are able to map the locations where the bees were detected in the image sequence, to the plants that can be seen in the images.
 
