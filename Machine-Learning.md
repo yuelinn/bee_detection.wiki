@@ -22,6 +22,8 @@ We trained YOLOv5 with the following settings:
 Below are some examples of correctly detected bees:
 ![image](https://user-images.githubusercontent.com/19858677/184861054-7d70d23e-321f-42a6-a265-8871a146a679.png)
 
+All metrics presented in this section were calculated using the evaluation scripts from the ultralytics YOLOv5 repo. We used the confidence threshold of 0.001 for all calculations. 
+
 The table below shows the performance of YOLOv5 on the 3 plants. 
 
 | Phacelia-rapeseed | Phacelia-weed | Clover |
