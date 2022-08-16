@@ -63,7 +63,7 @@ The images were capture at every 10 seconds for phacelia-rapeseed plants, and 20
 
 The data collected was then labelled using the offline [CVAT tool](https://github.com/openvinotoolkit/cvat). 
 There were 2 main cases where labelling was difficult:
-1. _The case where a bee could not be identified as a honey bee or a bumblebee, but is definitely a bee_: For these cases, we created an additional label, "unknown bees", which could be treated as special cases during training and testing.
-2. _The case where an insect looks like a bee but is not a bee_: For these cases, we ignore the insect and do not asign any label to it.
+1. **The cases where the bees could not be identified as a honey bee or a bumblebee, but is definitely a bee.** For these cases, we created an additional label, "unknown bees", which could be treated as special cases during training and testing.
+2. **The case where insects look like a bee but is not a bee.** For these cases, we ignore the insect and do not label it.
 
 We exported the data with the [CVAT YOLO format](https://openvinotoolkit.github.io/cvat/docs/manual/advanced/formats/format-yolo/). 
