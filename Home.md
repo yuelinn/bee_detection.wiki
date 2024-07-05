@@ -2,6 +2,8 @@
 
 ![bees](https://user-images.githubusercontent.com/19858677/183436090-546efb3c-b9a7-4041-9a75-7595eabbac15.png)
 
+This Wiki was written for the course NPW301 at the University of Bonn in 2022.
+For our most recent work, check out our paper "" (currently under review).
 
 Given the important role bees play in our ecosystem,
 we would like to be able to quantitatively measure the activity of bees in their natural environment. 
